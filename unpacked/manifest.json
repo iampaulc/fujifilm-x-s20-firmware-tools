@@ -1,0 +1,30 @@
+{
+  "model": "X-S20",
+  "slug": "x-s20",
+  "processor": "Unknown",
+  "file": "FWUP0031.DAT",
+  "version": "3.48",
+  "kind": 6,
+  "status": "READ-ONLY",
+  "sha256": "ca1c02452f8eb7763a5a4d2b042665dd10156d63dfa63b8da316e0385889ea8b",
+  "streams": [
+    {
+      "file": "stream_00_0x300274.bin",
+      "offsetHex": "0x300274",
+      "wordBits": 64,
+      "baseHex": "0x1101000",
+      "entryHex": "0x14d918c",
+      "gzName": "stream_00_0x300274.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x840274.bin",
+      "offsetHex": "0x840274",
+      "wordBits": 64,
+      "baseHex": "0x291b000",
+      "entryHex": "0x295ffa4",
+      "gzName": "stream_01_0x840274.c.gz",
+      "funcs": 1
+    }
+  ]
+}
